@@ -1,0 +1,7 @@
+{
+  "script": "skills/career-agent-scope/scripts/audit_scope.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

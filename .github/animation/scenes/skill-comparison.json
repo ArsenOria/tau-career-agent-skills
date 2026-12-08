@@ -1,0 +1,101 @@
+{
+  "id": "skill-comparison",
+  "title": "Career Agents Review Claude Skills",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Which career agent proposals should I review?",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "career-agent-scope"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Exact job grants",
+          "right": "3",
+          "kind": "good"
+        },
+        {
+          "text": "Job stops",
+          "right": "1",
+          "kind": "warn"
+        }
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "career-agent-action-preview"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Stopped · Held",
+          "right": "1 · 2",
+          "kind": "warn"
+        },
+        {
+          "text": "Eligible for manual review",
+          "right": "1",
+          "kind": "good"
+        }
+      ]
+    }
+  ],
+  "left_footer": "Synthetic policy and proposals evaluated at a stated UTC time.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Starter",
+  "resume": "Example_Project_Resume.pdf",
+  "daily_limit": 5,
+  "jobs": [
+    {
+      "title": "Process Improvement Associate",
+      "company": "Stripe",
+      "where": "United States · Hybrid",
+      "score": 94,
+      "logo": "stripe"
+    },
+    {
+      "title": "Program Support Analyst",
+      "company": "Spotify",
+      "where": "United States · Hybrid",
+      "score": 90,
+      "logo": "spotify"
+    },
+    {
+      "title": "Marketplace Planning Coordinator",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 86,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_ui": {
+    "list": "Matching roles for your approval",
+    "list_tag": "LinkedIn Easy Apply"
+  },
+  "right_footer": "Hosted Tau submits approved LinkedIn Easy Apply applications.",
+  "evidence": "Left values come from examples/scope-audit.md and examples/action-preview.md. At right, hosted LinkedIn Easy Apply and approval come from get-tau.com/linkedin-easy-apply-automation. The Starter daily cap is sourced from get-tau.com/pricing, checked 2026-12-09. Roles, match scores and approval clicks are fictional.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Career Agents Review Claude Skills",
+    "sub": "Check review scope, exact approvals, and stop rules.",
+    "chips": [
+      "career-agent-scope",
+      "career-agent-action-preview"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

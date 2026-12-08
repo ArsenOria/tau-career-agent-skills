@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Audit my career agent scope and its current expiry.",
+    "Which exact job and review grants are recorded in this policy?",
+    "Check whether an owner and stop controls are recorded for this career agent."
+  ],
+  "should_not_trigger": [
+    "Find open jobs this afternoon.",
+    "Look up which career agent plan costs less.",
+    "Apply to my saved postings."
+  ]
+}

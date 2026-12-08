@@ -1,0 +1,7 @@
+{
+  "script": "skills/career-agent-action-preview/scripts/preview_actions.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

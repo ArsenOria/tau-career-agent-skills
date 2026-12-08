@@ -1,0 +1,143 @@
+{
+  "brand": "Tau",
+  "brand_url": "https://get-tau.com",
+  "accent": "6d5dfb",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "connected": true,
+  "connection_url": "https://get-tau.com/pricing",
+  "license": "MIT",
+  "install_github": "Run these at the Claude Code prompt. The marketplace adds both skills under one plugin.",
+  "install_update": "Pull the latest commit (or re-download), then refresh the marketplace and rerun the quick start to confirm the output still matches the examples.",
+  "sponsor": "Tau maintains these MIT-licensed skills. You can support the project by starring it or sharing a synthetic example of a review issue.",
+  "official_related": true,
+  "keyword": "Career agents",
+  "title": "Tau - Career Agents Review Claude Skills",
+  "subscription": "Starter ($49/month) supports up to 5 applications a day and 100 a month. Pro ($99/month) supports up to 10 a day and 300 a month. Max ($199/month) supports up to 15 a day. You approve each application by default and can enable Autopilot on Pro and Max. The card-required 5-day free trial supports up to 5 a day on every plan. Prices exclude tax.",
+  "marketplace": {
+    "name": "tau-career-agent",
+    "plugin": "tau-career-agent",
+    "version": "0.1.0",
+    "author": "Tau (Oria One Inc.)",
+    "description": "Audit career agent scope and preview review proposals against recorded grants, approvals and stops.",
+    "github_repo": "ArsenOria/tau-career-agent-skills",
+    "published": true
+  },
+  "install_extracted": "Download or clone this repository. Add the repository root as a local marketplace, then install the plugin. See the [example inputs and installed runs](examples/README.md).",
+  "install_package": "For a client supporting individual skill uploads, zip one skill folder with this repository's LICENSE and NOTICE. Keep its SKILL.md, scripts and references together.",
+  "intro": "Audit the scope of career agents and preview their job-search proposals with open-source Claude skills from",
+  "alt": "The local skills check a fictional career agent policy and flag one stopped and two held proposals. A separate illustration shows hosted Tau submitting approved LinkedIn Easy Apply applications.",
+  "capabilities": [
+    [
+      "Audit the recorded owner, job grants, expiry and stops",
+      true,
+      true
+    ],
+    [
+      "Preview which recorded proposals are eligible for manual review",
+      true,
+      true
+    ],
+    [
+      "Find matching LinkedIn Easy Apply jobs using your resume",
+      false,
+      true
+    ],
+    [
+      "Submit approved Easy Apply applications from your LinkedIn account",
+      false,
+      true
+    ],
+    [
+      "Auto-submit eligible LinkedIn Easy Apply applications (Pro and Max)",
+      false,
+      true
+    ]
+  ],
+  "summary": "Check recorded grants, stops and approvals before evaluating proposed review work. Hosted Tau finds matching jobs and applies through LinkedIn Easy Apply. [Tau Easy Apply documentation](https://get-tau.com/linkedin-easy-apply-automation)",
+  "manual": "Record the owner, active window, exact job and review grants, and any stop settings. Compare each proposal with its current approval at the same UTC review time.",
+  "connection": "The two skills read a local JSON review file and print Markdown. The hosted Tau service applies separately through LinkedIn Easy Apply.",
+  "overview": "Career agents can help organize job-search work. A review policy makes the owner, allowed jobs, stop settings, and expiry visible before deciding what to inspect. NIST’s AI Risk Management Framework describes retaining an override or deactivation path as a general AI governance principle. [NIST AI RMF Core, Manage 2.4](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)\n\n- [Career Agent Scope](skills/career-agent-scope/SKILL.md) audits the recorded permission window, grants, stops, and approval inventory.\n- [Career Agent Action Preview](skills/career-agent-action-preview/SKILL.md) checks each supplied proposal against the recorded policy and approval.",
+  "quick_start_heading": "Check the fictional review queue",
+  "quick_start": "Run from the repository root with Python 3.9 or newer.\n\n```sh\npython3 -B skills/career-agent-scope/scripts/audit_scope.py examples/career-review.json\npython3 -B skills/career-agent-action-preview/scripts/preview_actions.py examples/career-review.json\n```\n\nThe [scope audit](examples/scope-audit.md) records three grants and a stopped job. The [action preview](examples/action-preview.md) reports one stopped, two held, and one eligible for manual review.",
+  "installed_audit": "Copy the [synthetic review file](examples/career-review.json) into a working folder and open Claude Code there.\n\n> Use the career-agent-scope skill with career-review.json. Run the bundled script and return its full Markdown.\n\n> Use the career-agent-action-preview skill with career-review.json. Run the bundled script and return its full Markdown.\n\nCompare with the [examples and recorded Claude Code responses](examples/README.md).",
+  "skills": [
+    {
+      "path": "skills/career-agent-scope/SKILL.md",
+      "name": "Career Agent Scope",
+      "ask": "What review scope, stops and approvals are recorded?",
+      "output": "A Markdown audit of the policy window, exact grants, stops and approval inventory."
+    },
+    {
+      "path": "skills/career-agent-action-preview/SKILL.md",
+      "name": "Career Agent Action Preview",
+      "ask": "Which proposed reviews are held, stopped or eligible for me to review?",
+      "output": "A per-proposal Markdown status with the reason and review time."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Record the policy and proposals",
+      "report": "Local JSON with policy, proposals and recorded approvals",
+      "example": "examples/career-review.json"
+    },
+    {
+      "task": "Inspect the scope",
+      "report": "Owner, expiry, grants, stops and approval inventory",
+      "example": "examples/scope-audit.md"
+    },
+    {
+      "task": "Review the proposals",
+      "report": "Proposal status and the reason it received that status",
+      "example": "examples/action-preview.md"
+    }
+  ],
+  "export_note": "Use the [local review schema](skills/career-agent-scope/references/review-format.md) to record job and owner aliases and the exact review time.",
+  "csv_workflow": "Audit the supplied policy, then preview the proposed review tasks. Confirm the current revision and compare review reasons with the record before deciding what to inspect.",
+  "connector_workflow": "Hosted Tau finds matching LinkedIn Easy Apply jobs, fills supported forms from your resume and previous answers, and waits for information it needs from you. You approve each application by default. Pro and Max offer optional Autopilot. [Tau Easy Apply automation](https://get-tau.com/linkedin-easy-apply-automation)",
+  "connect_steps": "1. Choose a [Tau plan](https://get-tau.com/pricing) and connect your LinkedIn account in Tau.\n2. Provide your reviewed resume and answer questions Tau sends you.\n3. Approve matching Easy Apply jobs or enable Autopilot on an eligible plan.\n\nSee the [connection guide](connector/README.md).",
+  "trust": "Keep real postings, draft content and policy-owner details private. Use aliases and synthetic records when sharing. LinkedIn prohibits unauthorized software that automates site activity and may restrict accounts or functionality. Tau describes the risk of LinkedIn restrictions when using its hosted automation. [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a1341543) · [Tau Easy Apply documentation](https://get-tau.com/linkedin-easy-apply-automation)",
+  "limits": "The local scripts use the supplied job IDs, stop settings, owner and approvals at the supplied review time. Approval records are assertions to verify with the owner. The three review kinds cover comparisons and draft or application review. The workflow ends with a report for a human decision.",
+  "faq": [
+    {
+      "question": "What does a career agent scope audit check?",
+      "answer": "It lists the policy owner, the start and expiry evaluated at the supplied UTC time, each exact job grant, and recorded stops and approvals."
+    },
+    {
+      "question": "Can an approval override a stop?",
+      "answer": "A recorded global or exact-job stop takes precedence over a valid approval. Missing stop information holds proposals for review."
+    },
+    {
+      "question": "When does a proposal need a new approval?",
+      "answer": "Record a fresh approval for the current owner, exact job and review kind, and revision when they change or the existing approval expires."
+    },
+    {
+      "question": "What happens at the expiry time?",
+      "answer": "The policy and approval windows each include their start and exclude their expiry. At the stated expiry timestamp, that record has expired."
+    },
+    {
+      "question": "How does this relate to Tau’s hosted career agent?",
+      "answer": "This package checks local records. Hosted Tau finds and applies to eligible LinkedIn Easy Apply roles with per-job approval by default and optional Autopilot on Pro and Max. Use Disconnect in Tau to end its hosted LinkedIn session. [Tau Easy Apply documentation](https://get-tau.com/linkedin-easy-apply-automation)"
+    }
+  ],
+  "contributing": "Include synthetic policy and proposals, the command you ran, and expected and actual output. Read the [verification guide](tests/README.md).",
+  "related": [
+    {
+      "name": "Tau Application Autofill Skills",
+      "url": "https://github.com/ArsenOria/tau-application-autofill-skills",
+      "why": "Review the mapping of supplied application fields to approved profile data."
+    },
+    {
+      "name": "Tau Job Application Email Skills",
+      "url": "https://github.com/ArsenOria/tau-job-application-email-skills",
+      "why": "Check a specific email draft against employer instructions and review approvals."
+    },
+    {
+      "name": "Tau Application History Skills",
+      "url": "https://github.com/ArsenOria/tau-application-history-skills",
+      "why": "Reconcile job search snapshots and report observed outcomes over time."
+    }
+  ]
+}

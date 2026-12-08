@@ -1,0 +1,10 @@
+{
+  "name": "tau-career-agent",
+  "description": "Audit career agent scope and preview review proposals against recorded grants, approvals and stops.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/tau-career-agent-skills"
+}

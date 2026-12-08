@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-12-09T15:00:00Z",
+  "policy": {
+    "owner_id": null,
+    "valid_from": null,
+    "expires_at": "2026-12-10T18:00:00Z",
+    "grants": null,
+    "stop_all": null,
+    "stopped_jobs": [
+      "CEDAR-SUPPORT"
+    ]
+  },
+  "proposals": [
+    {
+      "id": "P-01",
+      "kind": "compare_posting",
+      "job_id": "BIRCH-OPS",
+      "revision": null
+    },
+    {
+      "id": "P-02",
+      "kind": "review_draft",
+      "job_id": "BIRCH-OPS",
+      "revision": "V2"
+    },
+    {
+      "id": "P-03",
+      "kind": "review_application",
+      "job_id": "CEDAR-SUPPORT",
+      "revision": "V1"
+    },
+    {
+      "id": "P-04",
+      "kind": "review_draft",
+      "job_id": "MAPLE-DESK",
+      "revision": "V1"
+    }
+  ],
+  "approvals": [
+    {
+      "proposal_id": "P-OTHER",
+      "owner_id": "OWNER-DEMO",
+      "kind": "compare_posting",
+      "job_id": "BIRCH-OPS",
+      "revision": "V1",
+      "approved_at": "2026-12-09T12:00:00Z",
+      "expires_at": "2026-12-09T18:00:00Z"
+    },
+    {
+      "proposal_id": "P-02",
+      "owner_id": "OWNER-DEMO",
+      "kind": "review_draft",
+      "job_id": "BIRCH-OPS",
+      "revision": "V1",
+      "approved_at": "2026-12-09T12:10:00Z",
+      "expires_at": "2026-12-09T18:00:00Z"
+    },
+    {
+      "proposal_id": "P-03",
+      "owner_id": "OWNER-DEMO",
+      "kind": "review_application",
+      "job_id": "CEDAR-SUPPORT",
+      "revision": "V1",
+      "approved_at": "2026-12-09T12:20:00Z",
+      "expires_at": "2026-12-09T18:00:00Z"
+    }
+  ]
+}

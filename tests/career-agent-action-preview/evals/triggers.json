@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Preview which career agent proposals should be held under these approvals.",
+    "Check whether this review proposal still matches the approved revision.",
+    "Evaluate which human review proposals are stopped by the recorded policy."
+  ],
+  "should_not_trigger": [
+    "Submit these applications from my account.",
+    "Tell me the best role for my experience.",
+    "Draft a cold email and send it to the recruiter."
+  ]
+}

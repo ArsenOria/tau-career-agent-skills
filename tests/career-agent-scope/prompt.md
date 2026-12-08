@@ -1,0 +1,1 @@
+Use the career-agent-scope skill with career-review.json. Run the exact bundled Python command directly in Bash and return its full Markdown unchanged. Use Read for the bundled documentation if needed.
